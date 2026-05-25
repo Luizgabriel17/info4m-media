@@ -3,6 +3,7 @@ import { CalculaMedia } from './calcula-media/calcula-media';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [CalculaMedia],
   templateUrl: './app.html',
   styleUrl: './app.scss'
